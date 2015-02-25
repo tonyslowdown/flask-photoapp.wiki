@@ -21,8 +21,9 @@ sudo pip install --upgrade --allow-external Pyrex     --allow-unverified Pyrex  
 sudo pip install --upgrade --allow-external pygobject --allow-unverified pygobjec pygobject
 ```
 
-## Clone git repo
+## Clone git repo and install more dependencies
 ```shell
 cd ~
 git clone https://github.com/jjinking/flask-photoapp.git
+pip install -r flask-photoapp/requirements/dev.txt
 ```
