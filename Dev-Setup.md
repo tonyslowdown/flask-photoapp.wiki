@@ -7,7 +7,7 @@ Option 1: Virtual Machine
 Option 2: Hosted Server
 * Sign up for a free AWS EC2 instance (for 1 year) and set up an instance and select Ubuntu 14.04.02 for the OS
 
-## Install some dependencies
+## Install some dependencies and tools
 * Access virtual machine using ssh or open terminal within Ubuntu (if you installed the desktop version)
 * From the terminal, enter the following commands to update packages and install some dependencies
 
