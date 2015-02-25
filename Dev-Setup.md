@@ -17,6 +17,6 @@ sudo apt-get -y upgrade
 sudo apt-get install -y git emacs libapache2-mod-wsgi libmysqlclient-dev libfreetype6-dev libpng-dev libxft-dev libcurl4-openssl-dev python-gi apache2 graphviz cssmin Xvfb
 sudo apt-get install -y python-pip python-dev build-essential libpq-dev postgresql postgresql-contrib
 sudo pip install --upgrade pip virtualenv
-sudo pip install --allow-external Pyrex     --allow-unverified Pyrex    Pyrex
-sudo pip install --allow-external pygobject --allow-unverified pygobjec pygobject
+sudo pip install --upgrade --allow-external Pyrex     --allow-unverified Pyrex    Pyrex
+sudo pip install --upgrade --allow-external pygobject --allow-unverified pygobjec pygobject
 ```
