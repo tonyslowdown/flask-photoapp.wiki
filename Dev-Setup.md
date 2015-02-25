@@ -20,3 +20,9 @@ sudo pip install --upgrade pip virtualenv
 sudo pip install --upgrade --allow-external Pyrex     --allow-unverified Pyrex    Pyrex
 sudo pip install --upgrade --allow-external pygobject --allow-unverified pygobjec pygobject
 ```
+
+## Clone git repo
+```shell
+cd ~
+git clone https://github.com/jjinking/flask-photoapp.git
+```
