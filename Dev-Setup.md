@@ -26,5 +26,5 @@ sudo pip install --upgrade --allow-external pygobject --allow-unverified pygobje
 cd ~
 git clone https://github.com/jjinking/flask-photoapp.git
 cd flask-photoapp
-pip install -r requirements/dev.txt
+sudo pip install -r requirements/dev.txt
 ```
