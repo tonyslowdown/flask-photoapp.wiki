@@ -36,7 +36,7 @@ python manage.py deploy
 
 ### Run development server
 ```bash
-python manage.py runserver -h 0.0.0.0
+python manage.py runserver -h 0.0.0.0 -p 5000
 ```
 The web application can be viewed in a browser at the following url: http://127.0.0.1:5000
 * If you're running Ubuntu Desktop within a virtual machine, open Firefox within the virtual machine and go to the url above.
