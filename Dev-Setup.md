@@ -41,4 +41,4 @@ python manage.py runserver -h 0.0.0.0 -p 5000
 The web application can be viewed in a browser at the following url: http://127.0.0.1:5000
 * If you're running Ubuntu Desktop within a virtual machine, open Firefox within the virtual machine and go to the url above.
 * If you're running Ubuntu Server within a virtual machine, set up port forwarding ([Parallels](http://download.parallels.com/desktop/v4/docs/en/Parallels_Desktop_Users_Guide/22245.htm) or [VirtualBox](http://www.howtogeek.com/122641/how-to-forward-ports-to-a-virtual-machine-and-use-it-as-a-server/)), then open a browser within your host machine and go to the url above.
-* If you're using AWS, open a browser and go to http://<Server IP Address>:5000
+* If you're using AWS, open a browser and go to http://\<Server IP Address\>:5000
