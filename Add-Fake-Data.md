@@ -9,3 +9,4 @@ While within the ipython shell, enter the following commands to create fake user
 User.generate_fake(100)
 Post.generate_fake(100)
 ```
+You can now see a lot of fake users and fake posts on the site.
