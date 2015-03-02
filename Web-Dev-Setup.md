@@ -1,4 +1,4 @@
-## Setting up the dev machine
+## Setting up a linux machine for web dev
 
 Option 1: Virtual Machine
 * Download Ubuntu 14.04.02 .iso file from http://www.ubuntu.com/download (Desktop or Server)
