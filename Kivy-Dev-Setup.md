@@ -1,4 +1,4 @@
-# Set up Kivy dev in Ubuntu 14.04.2
+## Set up Kivy dev in Ubuntu 14.04.2
 
 Open a terminal, and enter the following commands
 ```bash
