@@ -21,10 +21,13 @@ sudo pip install --upgrade --allow-external Pyrex     --allow-unverified Pyrex  
 sudo pip install --upgrade --allow-external pygobject --allow-unverified pygobjec pygobject
 ```
 
+## Fork git repo into your own github account
+Please read https://help.github.com/articles/using-pull-requests/
+
 ## Clone git repo and install more dependencies
 ```bash
 cd ~
-git clone https://github.com/jjinking/flask-photoapp.git
+git clone git@github.com:<your github username>/flask-photoapp.git
 cd flask-photoapp
 sudo pip install -r requirements/dev.txt
 ```
