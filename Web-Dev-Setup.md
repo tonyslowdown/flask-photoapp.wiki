@@ -32,6 +32,9 @@ cd flask-photoapp
 sudo pip install -r requirements/dev.txt
 ```
 
+## Add remote upstream repository in order to pull updates from the original repository to your fork 
+Please read https://help.github.com/articles/syncing-a-fork/
+
 ## Deploy development version of the application
 ```bash
 python manage.py deploy
