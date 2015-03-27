@@ -11,3 +11,10 @@ sudo apt-get install -y pkg-config python-setuptools python-pygame python-opengl
 
 sudo pip install cython
 ```
+
+## Build and push to android device
+
+Connect device via usb, and enter following
+```bash
+buildozer android debug deploy run
+```
